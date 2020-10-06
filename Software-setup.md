@@ -5,7 +5,7 @@ The installers can be downloaded [here](https://www.xilinx.com/support/download/
 
 Make sure to download `Vivado Design Suite - HLx Editions - 2018.3  Full Product Installation` and NOT `Vivado Design Suite - HLx Editions Update 1 - 2018.3`
 
-Here's some info on what's compatible with what, and some known fixes. On other Linux distros it might help to fake the `/etc/os-release` file so the installer thinks that it's on Ubuntu as described [here](https://forums.xilinx.com/t5/Installation-and-Licensing/Xilinx-Unified-Installer-2020-1-Exception-in-thread-quot-SPLASH/m-p/1117457/highlight/true#M29525).
+Here's some info on what's compatible with what, and some known fixes.
 
 | Version |     Windows 10     |    Ubuntu 18.04    |  Ubuntu 20.04                       |
 |:-------:|:------------------:|:------------------:|:----------------------------------:|
