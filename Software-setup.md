@@ -18,13 +18,13 @@ Here's some info on what's compatible with what, and some known fixes. On other 
 
 Select the _HL WebPACK_ option (this is the free one) and configure the installer like this:
 
-<img src="images/vivadoinstall20183.png" width="60%">
+<img src="images/vivadoinstall20183.png" width="80%">
 
 #### 2019.2+ 
 
 Select the _Vitis_ option and configure the installer like this:
 
-<img src="images/vivadoinstall20192.png" width="60%">
+<img src="images/vivadoinstall20192.png" width="80%">
 
 ### Add PYNQ board files
 
