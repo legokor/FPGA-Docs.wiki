@@ -33,3 +33,20 @@ Copy them to:
 ```
 <Vivado install dir>/Vivado/<version>/data/boards/board_files
 ```
+
+# Git
+
+### Windows
+
+Download it from [here](https://git-scm.com/downloads). It includes Git BASH, Git Gui, and gitk.
+
+### Linux
+
+I guess you know what to do. 
+
+If not:
+```
+sudo apt install git gitk git-cola
+```
+Or use your favorite package manager instead of `apt`. `gitk` is a simple git tree viewer. I also like to use `git-cola` to stage things. It's very similar to Git Gui on Windows.
+
