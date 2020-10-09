@@ -37,7 +37,7 @@ Open the project and click on the add sources button:
 
 Select the type of the source. 
 
-On the next page click on `Add Files`, and select the ones you want. Make sure to uncheck `Copy sources into project`.
+On the next page click on `Add Files`, and select the ones you want. Make sure to **uncheck** `Copy sources into project`.
 
 If you want to create a new file, just click on `Create File` and change `File location` to the folder in the repo. 
 
