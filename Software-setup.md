@@ -26,6 +26,11 @@ Select the _Vitis_ option and configure the installer like this:
 
 <img src="images/vivadoinstall20192.png" width="80%">
 
+#### Additional steps on Linux
+You should run the provided setup script before running the applications. This sets the `PATH` variable and does some other stuff too. I guess the best way to do it is adding this line to your `.bashrc`:
+
+`source <Vivado install dir>/Vivado/<version>/settings64.sh`
+
 ### Add PYNQ board files
 
 Download the board files [here](https://github.com/xupsh/pynq-supported-board-file). 
