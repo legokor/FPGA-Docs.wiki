@@ -39,27 +39,3 @@ Copy them to:
 <Vivado install dir>/Vivado/<version>/data/boards/board_files
 ```
 
-# Git
-
-### Windows
-
-Download it from [here](https://git-scm.com/downloads). It includes Git BASH, Git Gui, and gitk.
-
-### Linux
-
-I guess you know what to do. 
-
-If not:
-```
-sudo apt install git gitk git-cola
-```
-Or use your favorite package manager instead of `apt`. `gitk` is a simple git tree viewer. I also like to use `git-cola` to stage things. It's very similar to Git Gui on Windows.
-
-### Configuration
-Start Git BASH in Windows or open a terminal in Linux. Set your username and email address with these two commands:
-```
-git config --global user.name "myusername"
-git config --global user.email "myemail@gmail.com"
-```
-These will be visible in your commits. It doesn't have to be the same one that you use on GitHub, but it's better to do that, because your commits will be linked to your user profile.
-
