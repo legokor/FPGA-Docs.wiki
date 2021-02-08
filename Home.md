@@ -1,7 +1,8 @@
 Welcome to the FPGA-Docs wiki!
 
 ## Tutorials
-* [Software setup](https://github.com/legokor/FPGA-Docs/wiki/Software-setup)
+* [HDLBits](https://hdlbits.01xz.net/) - a great Verilog practice website
+* [Xilinx Software setup](https://github.com/legokor/FPGA-Docs/wiki/Software-setup)
 * [Vivado and version control](https://github.com/legokor/FPGA-Docs/wiki/Vivado-and-version-control)
 * [DMA and AXI-Stream tutorials](https://github.com/legokor/FPGA-Docs/wiki/DMA-and-AXI-Stream-tutorials)
 
