@@ -9,6 +9,7 @@ Welcome to the FPGA-Docs wiki!
 ## Board and SoC documentation
 
 <img src="images/pynq-z2.jpg" width="40%">
+<img src="images/pynq-z2b.jpg" width="40%">
 
 * [PYNQ-Z2 website](https://www.tul.com.tw/productspynq-z2.html)
 * [PYNQ-Z2 XDC file](https://d2m32eurp10079.cloudfront.net/Download/pynq-z2_v1.0.xdc.zip)
