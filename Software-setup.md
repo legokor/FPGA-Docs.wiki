@@ -39,7 +39,7 @@ source <Vivado install dir>/Vivado/<version>/settings64.sh
 The installer should remove duplicate files, but it doesn't always succeed for some reason. Also, when multiple versions are installed, there are a ton of duplicate files between the versions. On Linux, it's easy to solve this.
 
 ```bash
-sudo rdfind -dryrun false -makehardlinks true /opt/Xilinx
+sudo rdfind -dryrun false -makehardlinks true <install path>/Xilinx
 ```
 
 ## Add PYNQ board files
